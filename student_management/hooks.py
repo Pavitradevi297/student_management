@@ -1,3 +1,4 @@
+
 app_name = "student_management"
 app_title = "Student Management"
 app_publisher = "Pavitradevi"
@@ -7,6 +8,7 @@ app_license = "mit"
 
 # Apps
 # ------------------
+app_include_js = "custom_desk.bundle.js"
 
 # required_apps = []
 
@@ -255,4 +257,4 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
-
+scheduler_events = {"daily": ["student_management.tasks.daily_maintenance"]}
