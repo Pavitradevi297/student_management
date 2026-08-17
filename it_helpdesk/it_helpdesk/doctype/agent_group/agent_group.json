@@ -1,0 +1,79 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-07-24 11:00:49.714086",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "agent_group_section",
+  "group_name",
+  "description",
+  "members",
+  "active",
+  "last_assigned_index"
+ ],
+ "fields": [
+  {
+   "fieldname": "agent_group_section",
+   "fieldtype": "Section Break",
+   "label": "Agent Group"
+  },
+  {
+   "fieldname": "group_name",
+   "fieldtype": "Data",
+   "label": "Group Name"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "members",
+   "fieldtype": "Table",
+   "label": "Members",
+   "options": "Agent Member"
+  },
+  {
+   "default": "0",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active"
+  },
+  {
+   "default": "-1",
+   "fieldname": "last_assigned_index",
+   "fieldtype": "Int",
+   "label": "Last Assigned Index",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-01 11:44:42.777270",
+ "modified_by": "pavitradevi297@gmail.com",
+ "module": "IT_Helpdesk",
+ "name": "Agent Group",
+ "owner": "pavitradevi297@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

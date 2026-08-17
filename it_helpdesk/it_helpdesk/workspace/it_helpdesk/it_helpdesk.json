@@ -1,0 +1,152 @@
+{
+ "app": "it_helpdesk",
+ "charts": [
+  {
+   "chart_name": "Tickets by status",
+   "label": "Tickets Status"
+  },
+  {
+   "chart_name": "Tickets by priority",
+   "label": "Tickets Priority"
+  },
+  {
+   "chart_name": "Tickets By Agent Group",
+   "label": "Agent Group Handling tickets"
+  },
+  {
+   "chart_name": "SLA Status",
+   "label": "SLA Status"
+  },
+  {
+   "chart_name": "Monthly Tickets",
+   "label": "Monthly Tickets"
+  }
+ ],
+ "content": "[{\"id\":\"6SM137lawQ\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h1\\\" style=\\\"\\\">IT Helpdesk Dashboard</span>\",\"col\":12}},{\"id\":\"1vDNxn8U39\",\"type\":\"paragraph\",\"data\":{\"text\":\"Monitor support tickets, SLA performance, and team workload\",\"col\":12}},{\"id\":\"MB3D1Vom2z\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h4\\\">\u2b50 Data Nexus \u2b50</span>\",\"col\":12}},{\"id\":\"5D9T0HazhB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"SLA Policy\",\"col\":4}},{\"id\":\"ypsXBe6TMV\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Agent Group\",\"col\":4}},{\"id\":\"IEyQMNy9CW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Support Ticket\",\"col\":4}},{\"id\":\"9iHsMKBtz6\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h4\\\">\u2b50 Mission Control \u2b50</span>\",\"col\":12}},{\"id\":\"UQL-pYz13Z\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":3}},{\"id\":\"PNtK0nZS6u\",\"type\":\"card\",\"data\":{\"card_name\":\"Transactions\",\"col\":3}},{\"id\":\"EJ4XRWhejR\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h4\\\">\u2b50 Mission Queue \u2b50</span>\",\"col\":12}},{\"id\":\"oZPWcvnpH8\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Opened Tickets\",\"col\":3}},{\"id\":\"hxbyxKR88L\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Progress Tickets\",\"col\":3}},{\"id\":\"3f4HmNljho\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Resolved Tickets\",\"col\":3}},{\"id\":\"UQtyS_UIK6\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Closed Tickets\",\"col\":3}},{\"id\":\"k1M8gw9KVc\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"SLA Breached Tickets\",\"col\":3}},{\"id\":\"Dzw_lc_lXZ\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Tickets within SLA\",\"col\":3}},{\"id\":\"k9jO3PE7zg\",\"type\":\"paragraph\",\"data\":{\"text\":\"<span class=\\\"h4\\\">\u2b50 Insight Matrix \u2b50</span>\",\"col\":12}},{\"id\":\"GYgi3DL6nE\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Tickets Status\",\"col\":12}},{\"id\":\"jeVARz0cmi\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Tickets Priority\",\"col\":12}},{\"id\":\"vZMaA6hOs_\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Agent Group Handling tickets\",\"col\":12}},{\"id\":\"DiN-GGsi8z\",\"type\":\"chart\",\"data\":{\"chart_name\":\"SLA Status\",\"col\":12}},{\"id\":\"INdhzv7Bed\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Monthly Tickets\",\"col\":12}}]",
+ "creation": "2026-07-27 11:35:38.573581",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "headset",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "IT Helpdesk",
+ "link_type": "DocType",
+ "links": [
+  {
+   "description": "Daily Operations",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Transactions",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Support Ticket",
+   "link_count": 0,
+   "link_to": "Support Ticket",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "description": "Master data",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "SLA Policy",
+   "link_count": 0,
+   "link_to": "SLA Policy",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Agent Group",
+   "link_count": 0,
+   "link_to": "Agent Group",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-08-01 14:10:07.594219",
+ "modified_by": "pavitradevi297@gmail.com",
+ "module": "IT_Helpdesk",
+ "name": "IT Helpdesk",
+ "number_cards": [
+  {
+   "label": "Opened Tickets",
+   "number_card_name": "Open Tickets"
+  },
+  {
+   "label": "Progress Tickets",
+   "number_card_name": "In Progress"
+  },
+  {
+   "label": "Resolved Tickets",
+   "number_card_name": "Resolved Tickets"
+  },
+  {
+   "label": "SLA Breached Tickets",
+   "number_card_name": "SLA Breached"
+  },
+  {
+   "label": "Closed Tickets",
+   "number_card_name": "Closed Tickets"
+  },
+  {
+   "label": "Tickets within SLA",
+   "number_card_name": "Within SLA"
+  }
+ ],
+ "owner": "pavitradevi297@gmail.com",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Support Ticket",
+   "link_to": "Support Ticket",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "SLA Policy",
+   "link_to": "SLA Policy",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Agent Group",
+   "link_to": "Agent Group",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "IT Helpdesk",
+ "type": "Workspace"
+}

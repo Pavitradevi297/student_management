@@ -5,6 +5,40 @@ app_description = "Project 7"
 app_email = "pavitradevi297@gmail.com"
 app_license = "mit"
 
+doc_events = {
+    "User": {
+            "validate": "it_helpdesk.it_helpdesk.doctype.test.test.custom_logic"
+        },
+
+    "*": {
+        "on_update": "it_helpdesk.config.events.on_update",
+    
+        "before_validate": "it_helpdesk.config.events.before_validate",
+        "before_save": "it_helpdesk.config.events.before_save",
+        "after_insert": "it_helpdesk.config.events.after_insert",
+            "before_insert": "it_helpdesk.config.events.before_insert",
+        "before_rename": "it_helpdesk.config.events.before_rename",
+        "after_rename": "it_helpdesk.config.events.after_rename",
+        "before_submit": "it_helpdesk.config.events.before_submit",
+        "on_submit": "it_helpdesk.config.events.on_submit",
+        "before_cancel": "it_helpdesk.config.events.before_cancel",
+        "on_cancel": "it_helpdesk.config.events.on_cancel",
+        "before_discard": "it_helpdesk.config.events.before_discard",
+        "on_discard": "it_helpdesk.config.events.on_discard",
+        "on_trash": "it_helpdesk.config.events.on_trash",
+        "after_delete": "it_helpdesk.config.events.after_delete",
+        "before_update_after_submit": "it_helpdesk.config.events.before_update_after_submit",
+        "on_update_after_submit": "it_helpdesk.config.events.on_update_after_submit",
+        "before_print": "it_helpdesk.config.events.before_print",
+        "on_payment_authorized": "it_helpdesk.config.events.on_payment_authorized",
+        "on_payment_paid": "it_helpdesk.config.events.on_payment_paid",
+        "on_payment_failed": "it_helpdesk.config.events.on_payment_failed",
+        "on_payment_charge_processed": "it_helpdesk.config.events.on_payment_charge_processed",
+        "on_payment_mandate_charge_processed": "it_helpdesk.config.events.on_payment_mandate_charge_processed",
+        "on_payment_mandate_acquisition_processed": "it_helpdesk.config.events.on_payment_mandate_acquisition_processed",
+    }
+}
+
 # Apps
 # ------------------
 
