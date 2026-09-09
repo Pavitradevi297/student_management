@@ -1,0 +1,23 @@
+<div class="container-fluid">
+    <h3>Student Sales Summary</h3>
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Customer</th>
+                <th>Posting Date</th>
+                <th>Grand Total</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <% for (var i = 0; i < data.length; i++) { %>
+                <tr>
+                    <td><%= data[i].customer %></td>
+                    <td><%= dateutil.str_to_user(data[i].posting_date) %></td>
+                    <td><%= format_money(data[i].grand_total) %></td>
+                </tr>
+            <% } %>
+        </tbody>
+    </table>
+</div>
