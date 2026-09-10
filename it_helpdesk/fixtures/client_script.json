@@ -1,0 +1,90 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Student",
+  "enabled": 1,
+  "modified": "2026-07-21 15:44:24.803555",
+  "module": "",
+  "name": "Age calculation",
+  "script": "frappe.ui.form.on(\"Student\", {\r\n    dob: function(frm) {\r\n        if (frm.doc.dob) {\r\n            let birth = new Date(frm.doc.dob);\r\n            let today = new Date();\r\n            let age = today.getFullYear() - birth.getFullYear();\r\n            let month = today.getMonth() - birth.getMonth();\r\n            if (month < 0 || (month === 0 && today.getDate() < birth.getDate())) {\r\n                age--;\r\n            }\r\n            frm.set_value(\"age\", age);\r\n        }\r\n    }\r\n});",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Student",
+  "enabled": 1,
+  "modified": "2026-07-21 16:01:40.887079",
+  "module": "",
+  "name": "Attendance",
+  "script": "frappe.ui.form.on(\"Student\", {\r\n    attendance_: function(frm) {\r\n        if (frm.doc.attendance_ < 50) {\r\n            frm.set_df_property(\"attendance_\", \"label\", \"🔴 Attendance %\"); }\r\n        else if (frm.doc.attendance_ <= 75) {\r\n            frm.set_df_property(\"attendance_\", \"label\", \"🟡 Attendance %\"); }\r\n        else {\r\n            frm.set_df_property(\"attendance_\", \"label\", \"🟢 Attendance %\"); }\r\n    },\r\n    refresh: function(frm) {\r\n        if (frm.doc.attendance_ < 50) {\r\n            frm.set_df_property(\"attendance_\", \"label\", \"🔴 Attendance %\"); }\r\n        else if (frm.doc.attendance_ <= 75) {\r\n            frm.set_df_property(\"attendance_\", \"label\", \"🟡 Attendance %\");}\r\n        else {\r\n            frm.set_df_property(\"attendance_\", \"label\", \"🟢 Attendance %\");}\r\n    }\r\n});",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Student",
+  "enabled": 1,
+  "modified": "2026-07-21 16:05:52.898038",
+  "module": null,
+  "name": "Fees",
+  "script": "frappe.ui.form.on(\"Student\", {\r\n    fees: function(frm){\r\n        if(frm.doc.fees > 100000){\r\n            frappe.msgprint({\r\n                title:\"Warning\",\r\n                message:\"Fees is greater than ₹100000\",\r\n                indicator:\"orange\"\r\n            });\r\n        }\r\n    }\r\n});",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Student",
+  "enabled": 1,
+  "modified": "2026-07-21 16:19:13.344884",
+  "module": null,
+  "name": "State",
+  "script": "frappe.ui.form.on(\"Student\", {\r\n    attendance_: function(frm){\r\n        if(frm.doc.attendance_ < 40){\r\n            frm.set_value(\"active\",\"Inactive\");\r\n        }\r\n        else{\r\n            frm.set_value(\"\",\"Active\");\r\n        }\r\n    }\r\n});",
+  "view": "Form"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Support Ticket",
+  "enabled": 1,
+  "modified": "2026-08-01 11:55:18.902864",
+  "module": null,
+  "name": "Color Indicators",
+  "script": "frappe.listview_settings[\"Support Ticket\"] = {\r\n    get_indicator(doc) {\r\n\r\n        if (doc.workflow_state === \"Open\") {\r\n            return [\"Open\", \"green\", \"workflow_state,=,Open\"];\r\n        }\r\n\r\n        if (doc.workflow_state === \"In Progress\") {\r\n            return [\"In Progress\", \"orange\", \"workflow_state,=,In Progress\"];\r\n        }\r\n\r\n        if (doc.workflow_state === \"Resolved\") {\r\n            return [\"Resolved\", \"blue\", \"workflow_state,=,Resolved\"];\r\n        }\r\n\r\n        if (doc.workflow_state === \"Closed\") {\r\n            return [\"Closed\", \"gray\", \"workflow_state,=,Closed\"];\r\n        }\r\n    }\r\n};",
+  "view": "List"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Support Ticket",
+  "enabled": 1,
+  "modified": "2026-08-01 18:39:06.368545",
+  "module": "IT_Helpdesk",
+  "name": "Color setter",
+  "script": "frappe.ui.form.on(\"Support Ticket\", {\r\n    refresh(frm) {\r\n\r\n        if (frm.doc.sla_status === \"Within SLA\") {\r\n            frm.page.set_indicator(\"Within SLA\", \"green\");\r\n        }\r\n\r\n        else if (frm.doc.sla_status === \"Breached\") {\r\n            frm.page.set_indicator(\"Breached\", \"red\");\r\n        }\r\n\r\n    }\r\n});",
+  "view": "List"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "Support Ticket",
+  "enabled": 1,
+  "modified": "2026-08-01 18:40:14.972508",
+  "module": "IT_Helpdesk",
+  "name": "Color setter2",
+  "script": "frappe.ui.form.on(\"Support Ticket\", {\r\n    refresh(frm) {\r\n\r\n        if (frm.doc.status === \"Open\") {\r\n            frm.page.set_indicator(\"Open\", \"blue\");\r\n        }\r\n\r\n        else if (frm.doc.status === \"In Progress\") {\r\n            frm.page.set_indicator(\"In Progress\", \"orange\");\r\n        }\r\n\r\n        else if (frm.doc.status === \"Resolved\") {\r\n            frm.page.set_indicator(\"Resolved\", \"green\");\r\n        }\r\n\r\n        else if (frm.doc.status === \"Closed\") {\r\n            frm.page.set_indicator(\"Closed\", \"grey\");\r\n        }\r\n\r\n    }\r\n});",
+  "view": "List"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Client Script",
+  "dt": "User",
+  "enabled": 1,
+  "modified": "2026-09-10 17:04:38.797720",
+  "module": null,
+  "name": "Guides1",
+  "script": "frappe.ui.form.on('User', {\r\n    refresh(frm) {\r\n        frm.add_custom_button('Send Welcome Email', () => {\r\n            frappe.msgprint('Email Sent!');\r\n        }, 'Actions');\r\n    }\r\n});",
+  "view": "Form"
+ }
+]
